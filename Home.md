@@ -1,1 +1,1 @@
-Welcome to the space-killer wiki!
+* [screenshots](https://github.com/benjaminlefevre/space-killer/wiki/Screenshots)
